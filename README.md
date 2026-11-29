@@ -10,4 +10,7 @@
 
 工程化技术:nginx docker images container compose git
 
+well,this website maybe is mine last website in thd few month,cause i want learn c AND somethingelse to makd sure i
+have more konwlage do crate new ll
+
 
